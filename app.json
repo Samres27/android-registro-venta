@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Sistema Registro Tiendas",
+    "slug": "sistemas-registro-tiendas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1a1a2e",
+    "primaryColor": "#023c69",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#1a1a2e"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "com.samres2709.sistemasregistrotiendas"
+    },
+    "ios": {
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Permitir acceso a la galería para adjuntar comprobante de pago QR"
+      }
+    },
+    "plugins": [
+      "expo-sharing",
+      "expo-status-bar",
+      "./plugins/withNetworkSecurityConfig"
+    ]
+  }
+}

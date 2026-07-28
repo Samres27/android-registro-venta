@@ -1,0 +1,16 @@
+export default {
+  background: '#1a1a2e',
+  surface: '#16213e',
+  border: '#0f3460',
+  accent: '#e94560',
+  success: '#4caf50',
+  successBadge: '#2e7d32',
+  paymentCard: '#1a2e1a',
+  warning: '#f5a623',
+  errorBanner: '#2a1a1a',
+  text: '#fff',
+  textSecondary: '#888',
+  placeholder: '#666',
+  iconNeutral: '#555',
+  primary: '#023c69',
+};
